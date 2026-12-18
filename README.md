@@ -1,4 +1,4 @@
-# 赣升词场 V5｜江西专升本英语冒险记忆站（参考词库扩充版）
+# 赣升词场 V7｜江西专升本英语冒险记忆站（参考词库扩充版）
 
 ## 本次词库扩充
 
@@ -35,3 +35,9 @@
 - 原始 CSV：https://raw.githubusercontent.com/busiyiworld/maimemo-export/main/exported/translation/专升本英语词汇40天一本通.csv
 - 专升本高频短语整理：https://www.eol.cn/chengkao/ck-wyw/20250706161450.html
 - 专升本固定搭配汇总：https://www.eol.cn/chengkao/ck-wyw/20250621162436.html
+
+
+## V7 手机发音升级
+V7 默认开启自动英文朗读。记忆训练的新卡片、英文提示题，以及 Boss/闪电战中实际显示英文目标的题目会自动读出目标词；中文提示、拼写题和例句挖空题会在答题后的记忆卡显示时读出，避免提前泄露答案。页面顶部可关闭自动朗读，手动重听按钮不受影响。
+
+朗读优先使用设备浏览器的 Web Speech API，系统语音报错或不支持时尝试在线备用 TTS，因此备用方案需要网络。移动设备应使用最新版 Safari 或 Chrome；请确保媒体音量开启。
